@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T14:23:07.878Z",
+  "updatedAt": "2026-12-03T16:45:12.257Z",
   "services": [
     {
       "id": "site",
@@ -7,17 +7,10 @@
       "url": "https://transyouth.xyz",
       "history": [
         {
-          "ts": "2026-12-01T16:58:37.289Z",
+          "ts": "2026-12-03T16:45:12.257Z",
           "status": "degraded",
           "http": 403,
-          "rtt": 125,
-          "note": "HTTP 403"
-        },
-        {
-          "ts": "2026-12-02T14:23:07.878Z",
-          "status": "degraded",
-          "http": 403,
-          "rtt": 213,
+          "rtt": 249,
           "note": "HTTP 403"
         }
       ]
