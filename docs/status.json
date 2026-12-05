@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T00:40:15.733Z",
+  "updatedAt": "2026-12-05T08:29:16.876Z",
   "services": [
     {
       "id": "site",
@@ -25,6 +25,13 @@
           "status": "degraded",
           "http": 403,
           "rtt": 155,
+          "note": "HTTP 403"
+        },
+        {
+          "ts": "2026-12-05T08:29:16.876Z",
+          "status": "degraded",
+          "http": 403,
+          "rtt": 135,
           "note": "HTTP 403"
         }
       ]
