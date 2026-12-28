@@ -1,18 +1,11 @@
 {
-  "updatedAt": "2026-12-28T02:07:46.991Z",
+  "updatedAt": "2026-12-28T09:47:20.909Z",
   "services": [
     {
       "id": "site",
       "name": "跨青年 - 网站",
       "url": "https://transyouth.xyz",
       "history": [
-        {
-          "ts": "2026-12-27T05:38:59.517Z",
-          "status": "degraded",
-          "http": 403,
-          "rtt": 200,
-          "note": "HTTP 403"
-        },
         {
           "ts": "2026-12-27T12:07:51.546Z",
           "status": "degraded",
@@ -39,6 +32,13 @@
           "status": "degraded",
           "http": 403,
           "rtt": 155,
+          "note": "HTTP 403"
+        },
+        {
+          "ts": "2026-12-28T09:47:20.909Z",
+          "status": "degraded",
+          "http": 403,
+          "rtt": 128,
           "note": "HTTP 403"
         }
       ]
